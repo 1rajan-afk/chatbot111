@@ -54,7 +54,7 @@ gain = min(28000 / peak, 1000)
 return make_wav((int((b - mean) * gain) for b in pcm), rate) 
 def understand(wav): 
 prompt = ('Transcribe this audio, then answer it in the language spoken, 
-in at most ' 
+in at most ') 
 'two short sentences of plain text. Return JSON: 
 {"transcript":"","reply":""}. ' 
 'If there is no clear speech, ask the user to repeat.') 
